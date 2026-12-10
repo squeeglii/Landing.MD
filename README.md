@@ -31,7 +31,8 @@ enabled through a config, growing a personal passion project into a project that
 
 This is by far my most impactful project in terms of reach. Being in front of so many users has enabled me to iterate upon 
 the core Bridging feature so that it suits the widest range of people. This exposure has pushed improvements in its resilience 
-through better testing, compatibility with other modifications, 
+through better testing, compatibility with other modifications, and structural improvements to make it easier to iterate on for
+larger features in the future.
 
 The install counts for this project are the combination of:
 
